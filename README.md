@@ -144,3 +144,28 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+feat: implement Book and Coffee models
+
+Add a Book class with title and integer-validated page_count attributes,
+and implement turn_page() with the required message.
+
+Add a Coffee class with size validation for Small, Medium, and Large,
+and implement tip() to print the required message and increase the price by 1.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>feat: implement Book and Coffee models
+
+Add a Book class with title and integer-validated page_count attributes,
+and implement turn_page() with the required message.
+
+Add a Coffee class with size validation for Small, Medium, and Large,
+and implement tip() to print the required message and increase the price by 1.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>feat: implement Book and Coffee models
+
+Add a Book class with title and integer-validated page_count attributes,
+and implement turn_page() with the required message.
+
+Add a Coffee class with size validation for Small, Medium, and Large,
+and implement tip() to print the required message and increase the price by 1.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
